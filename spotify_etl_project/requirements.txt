@@ -1,0 +1,4 @@
+apache-airflow==2.7.1
+snowflake-connector-python
+pandas
+psycopg2-binary
